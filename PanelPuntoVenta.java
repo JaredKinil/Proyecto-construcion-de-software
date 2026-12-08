@@ -77,7 +77,7 @@ public class PanelPuntoVenta extends JPanel {
         JButton btnVender = new JButton("Confirmar Venta / Descontar Copia");
         btnVender.setFont(new Font("SansSerif", Font.BOLD, 13));
         btnVender.setBackground(new Color(39, 174, 96));
-        btnVender.setForeground(Color.WHITE);
+        btnVender.setForeground(Color.BLACK);
         btnVender.setFocusPainted(false);
         btnVender.addActionListener(e -> procesarVenta());
 

@@ -75,7 +75,7 @@ public class PanelRegistroInventario extends JPanel {
         // Botón para registrar el libro
         JButton btnRegistrar = new JButton("Registrar en Inventario");
         btnRegistrar.setBackground(new Color(41, 128, 185));
-        btnRegistrar.setForeground(Color.WHITE);
+        btnRegistrar.setForeground(Color.BLACK);
         btnRegistrar.setFocusPainted(false);
         btnRegistrar.addActionListener(e -> registrarLibro());
 
