@@ -1,0 +1,36 @@
+SISTEMA DE PUNTO DE VENTA E INVENTARIO DE LIBRERÍA
+Proyecto final - Construcción de software (ADA 7)
+
+Equipo 9:
+
+Brandon López Gómez
+Jared Samuel Mendez Kinil
+Pedro Roman Dominguez Rodriguez
+
+
+REQUISITOS
+- Java 16 o superior (JDK).
+- VS Code con el Extension Pack for Java, o IntelliJ IDEA.
+
+CÓMO EJECUTAR EL SISTEMA
+1. Clonar o descargar este repositorio.
+2. Abrir la carpeta del proyecto en el IDE.
+3. Ejecutar el método main de Main.java.
+   Se abre la ventana con tres libros de ejemplo ya cargados.
+
+CÓMO EJECUTAR LAS PRUEBAS
+1. Abrir GestorTest.java.
+2. Ejecutar su método main.
+3. En la consola deben aparecer las 6 pruebas con [OK] y el mensaje
+   "TODAS LAS PRUEBAS PASARON CORRECTAMENTE."
+
+ARCHIVOS PRINCIPALES
+- Libro.java: datos de cada libro (ISBN, título, autor y copias).
+- Gestor.java: registra, busca y vende libros del inventario.
+- LibroNoEncontradoException.java y LibroNoDisponibleException.java:
+  avisos cuando un libro no existe o no tiene copias.
+- PuntoVentaGUI.java: ventana principal con dos pestañas.
+- PanelPuntoVenta.java: pestaña para consultar y vender libros.
+- PanelRegistroInventario.java: pestaña para registrar libros y ver el inventario.
+- Main.java: punto de entrada del sistema.
+- GestorTest.java: pruebas unitarias del Gestor.
